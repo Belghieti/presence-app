@@ -18,6 +18,14 @@ target/
 *.iws
 *.iml
 *.ipr
+*.class
+*.jar
+*.war
+*.iml
+*.log
+/.idea
+/.mvn
+
 
 ### NetBeans ###
 /nbproject/private/
